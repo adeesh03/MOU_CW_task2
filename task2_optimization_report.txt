@@ -1,0 +1,100 @@
+================================================================================
+TASK 2 PART 2: OPTIMIZATION ALGORITHMS COMPARISON REPORT
+CEC'2005 Benchmark Functions
+================================================================================
+
+EXPERIMENTAL SETUP
+--------------------------------------------------------------------------------
+Functions tested: 3
+Dimensions: [2, 10]
+Algorithms: ['Genetic Algorithm', 'Particle Swarm', 'Simulated Annealing']
+Runs per configuration: 15
+Max iterations: 100
+
+BENCHMARK FUNCTIONS
+--------------------------------------------------------------------------------
+
+F1_Sphere:
+  Description: Unimodal, smooth
+  Bounds: (-100, 100)
+  Global minimum: -450
+
+F6_Rosenbrock:
+  Description: Narrow valley, difficult
+  Bounds: (-100, 100)
+  Global minimum: 390
+
+F9_Rastrigin:
+  Description: Highly multimodal
+  Bounds: (-5, 5)
+  Global minimum: -330
+
+
+DETAILED RESULTS
+================================================================================
+
+F1_Sphere
+--------------------------------------------------------------------------------
+
+Dimension D=2:
+Algorithm                 Best         Worst        Mean         Std          Time(s)     
+-------------------------------------------------------------------------------------
+Genetic Algorithm         -450.0000    -450.0000    -450.0000    0.0000       0.0420      
+Particle Swarm            -450.0000    -450.0000    -450.0000    0.0000       0.0115      
+Simulated Annealing       -450.0000    -450.0000    -450.0000    0.0000       0.0089      
+
+Dimension D=10:
+Algorithm                 Best         Worst        Mean         Std          Time(s)     
+-------------------------------------------------------------------------------------
+Genetic Algorithm         -449.9999    -427.9649    -448.5265    5.4953       0.0519      
+Particle Swarm            -448.0751    -179.5141    -396.8298    78.8010      0.0430      
+Simulated Annealing       -450.0000    -450.0000    -450.0000    0.0000       0.0388      
+
+F6_Rosenbrock
+--------------------------------------------------------------------------------
+
+Dimension D=2:
+Algorithm                 Best         Worst        Mean         Std          Time(s)     
+-------------------------------------------------------------------------------------
+Genetic Algorithm         390.0295     447.6673     406.7624     18.2916      0.0349      
+Particle Swarm            390.0000     459.3115     411.9038     23.6872      0.0282      
+Simulated Annealing       390.0000     390.0000     390.0000     0.0000       0.0113      
+
+Dimension D=10:
+Algorithm                 Best         Worst        Mean         Std          Time(s)     
+-------------------------------------------------------------------------------------
+Genetic Algorithm         398.3929     11551.6593   2088.6379    3192.0354    0.0611      
+Particle Swarm            2024.5818    6952504.4451 981015.8073  1789847.0381 0.0454      
+Simulated Annealing       390.0000     655.3821     408.1850     66.0753      0.0538      
+
+F9_Rastrigin
+--------------------------------------------------------------------------------
+
+Dimension D=2:
+Algorithm                 Best         Worst        Mean         Std          Time(s)     
+-------------------------------------------------------------------------------------
+Genetic Algorithm         -330.0000    -329.9957    -329.9997    0.0011       0.0516      
+Particle Swarm            -330.0000    -329.0050    -329.7347    0.4400       0.0150      
+Simulated Annealing       -330.0000    -329.0050    -329.7347    0.4400       0.0096      
+
+Dimension D=10:
+Algorithm                 Best         Worst        Mean         Std          Time(s)     
+-------------------------------------------------------------------------------------
+Genetic Algorithm         -327.1597    -310.6980    -320.7053    4.3596       0.0643      
+Particle Swarm            -323.8730    -291.7535    -304.4661    7.9588       0.0448      
+Simulated Annealing       -330.0000    -326.0202    -328.2091    0.9046       0.0497      
+
+
+OVERALL RANKING
+--------------------------------------------------------------------------------
+1. Simulated Annealing: 17 points
+2. Genetic Algorithm: 13 points
+3. Particle Swarm: 6 points
+
+
+CONCLUSIONS
+================================================================================
+1. Best overall algorithm: Simulated Annealing
+2. Dimension scaling: All algorithms show performance degradation
+3. Function characteristics matter: Different algorithms excel on different landscapes
+4. Recommendation: Use ensemble or adaptive approach for unknown problems
